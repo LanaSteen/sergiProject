@@ -1,0 +1,21 @@
+
+
+
+
+
+
+
+@for (item of cars; track $index) {
+  <div class="card" style="width: 18rem;">
+  <img [src]="item.imageUrl1" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{item.brand}}</h5>
+    <p class="card-text">{{item.model}}</p>
+    <a routerLink="/details" [queryParams]="{id: item.id}" class="btn btn-primary">More Info</a>
+  </div>
+</div>
+
+
+
+}
+

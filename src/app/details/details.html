@@ -1,0 +1,19 @@
+<p>details works!</p>
+
+
+
+
+
+
+
+
+@if(selectedCar){
+    <div class="card" style="width: 18rem;">
+  <img [src]="selectedCar.imageUrl1" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{selectedCar.brand}}</h5>
+    <p class="card-text">{{selectedCar.model}}</p>
+    <!-- <a routerLink="/details" [queryParams]="{id: item.id}" class="btn btn-primary">More Info</a> -->
+  </div>
+</div>
+}
